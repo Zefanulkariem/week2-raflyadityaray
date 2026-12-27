@@ -89,7 +89,7 @@ fun IdentifyPage() {
             fontFamily = GoogleSans
         )
         Text(
-            text = "Mahasiswa RPL hobi yang ngulik berbau DKV (motion / design graphics," +
+            text = "Mahasiswa RPL yang hobi ngulik ilmu DKV (motion / design graphics," +
                     " dan bikin animasi 3D). Suka eksperimen visual yang rapi.",
             textAlign = TextAlign.Center,
             fontSize = 14.sp,
